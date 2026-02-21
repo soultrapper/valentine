@@ -1,0 +1,75 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #fff0f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #c2185b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: #ad1457;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Headings */
+h2 {
+    color: #c2185b;
+}
+
+/* Card Style */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Highlighted Text */
+.highlight {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* Media Elements */
+video, audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background: #c2185b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
